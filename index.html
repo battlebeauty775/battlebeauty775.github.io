@@ -295,6 +295,8 @@
       flex-direction: column;
     }
 
+    .video-card video { width:100%; height:320px; object-fit:cover; display:block; background:#140a09; border-bottom:1px solid var(--border-gold); }
+    .video-card.landscape video { height:auto; aspect-ratio:16/9; }
     .video-empty-slot {
       height: 205px;
       background: linear-gradient(135deg, #2b1816, #140a09);
@@ -596,46 +598,50 @@
       <div class="section-header">
         <span class="section-eyebrow" data-i18n="vid_eyebrow">Battle Beauty Hair Academy</span>
         <h2 data-i18n="vid_title">Step-by-Step Video Tutorials</h2>
-        <p data-i18n="vid_sub">Our video library is being updated with fresh styling demonstrations, blowout tutorials, and hair care routines. Check back soon as new videos go live!</p>
+        <p data-i18n="vid_sub">Real demonstrations from Battle Beauty at Meadowood Mall — watch each tool in action, then come try it in person.</p>
       </div>
 
       <div class="academy-grid">
-        <!-- Empty Video Slot 1 -->
-        <div class="video-card">
-          <div class="video-empty-slot">
-            <div class="play-circle">▶</div>
-            <span class="slot-badge" data-i18n="vid_slot_badge">Video Slot 01 • Coming Soon</span>
-            <span class="slot-sub" data-i18n="vid_slot_sub">Ready for upcoming tutorial upload</span>
-          </div>
+        <div class="video-card landscape">
+          <video src="videos/ir-dryer.mp4" poster="videos/ir-dryer.jpg" muted loop playsinline preload="metadata" controls></video>
           <div class="video-info">
-            <h3 data-i18n="vid1_title">Blowout Brush Volume & Bristle Care</h3>
-            <p data-i18n="vid1_desc">How to detangle hair completely first and achieve a smooth, frizz-free blowout without stressing the bristles.</p>
+            <h3 data-i18n="vid1_title">Infra Red Dryer Blowout</h3>
+            <p data-i18n="vid1_desc">Watch the infrared blowout brush smooth hair while red light works at the scalp.</p>
           </div>
         </div>
-
-        <!-- Empty Video Slot 2 -->
-        <div class="video-card">
-          <div class="video-empty-slot">
-            <div class="play-circle">▶</div>
-            <span class="slot-badge" data-i18n="vid_slot_badge">Video Slot 02 • Coming Soon</span>
-            <span class="slot-sub" data-i18n="vid_slot_sub">Ready for upcoming tutorial upload</span>
-          </div>
+        <div class="video-card ">
+          <video src="videos/steam-brush.mp4" poster="videos/steam-brush.jpg" muted loop playsinline preload="metadata" controls></video>
           <div class="video-info">
-            <h3 data-i18n="vid2_title">Red LED & IR+ Wide Styler Guide</h3>
-            <p data-i18n="vid2_desc">Selecting the right temperature for your hair texture and gliding smoothly for glass-like shine.</p>
+            <h3 data-i18n="vid2_title">Steam Scalp Rejuvenation Brush</h3>
+            <p data-i18n="vid2_desc">Red light, blue light, steam and vibration — the full scalp ritual in 30 seconds.</p>
           </div>
         </div>
-
-        <!-- Empty Video Slot 3 -->
-        <div class="video-card">
-          <div class="video-empty-slot">
-            <div class="play-circle">▶</div>
-            <span class="slot-badge" data-i18n="vid_slot_badge">Video Slot 03 • Coming Soon</span>
-            <span class="slot-sub" data-i18n="vid_slot_sub">Ready for upcoming tutorial upload</span>
-          </div>
+        <div class="video-card ">
+          <video src="videos/styling-comb.mp4" poster="videos/styling-comb.jpg" muted loop playsinline preload="metadata" controls></video>
           <div class="video-info">
-            <h3 data-i18n="vid3_title">Botanical Hair Care Layering</h3>
-            <p data-i18n="vid3_desc">How to apply Trio Miracle Oil, Moroccan Serum, and Moroccan Mask for thermal protection and hydration.</p>
+            <h3 data-i18n="vid3_title">Styling Comb in Action</h3>
+            <p data-i18n="vid3_desc">The heated styling comb gliding through for a smooth, sleek, straight finish.</p>
+          </div>
+        </div>
+        <div class="video-card ">
+          <video src="videos/capsules.mp4" poster="videos/capsules.jpg" muted loop playsinline preload="metadata" controls></video>
+          <div class="video-info">
+            <h3 data-i18n="vid4_title">Hair Gloss Serum Capsules</h3>
+            <p data-i18n="vid4_desc">One capsule, instant gloss — see the shine before the blowout.</p>
+          </div>
+        </div>
+        <div class="video-card landscape">
+          <video src="videos/trio.mp4" poster="videos/trio.jpg" muted loop playsinline preload="metadata" controls></video>
+          <div class="video-info">
+            <h3 data-i18n="vid5_title">Trio Miracle Oil</h3>
+            <p data-i18n="vid5_desc">Shake, spray at arm's length, one pump each side — the heavy three-oil finish, done right.</p>
+          </div>
+        </div>
+        <div class="video-card ">
+          <video src="videos/beard.mp4" poster="videos/beard.jpg" muted loop playsinline preload="metadata" controls></video>
+          <div class="video-info">
+            <h3 data-i18n="vid6_title">Styling Comb for Beards</h3>
+            <p data-i18n="vid6_desc">Long beard, straightened and aligned — the comb is not just for hair.</p>
           </div>
         </div>
       </div>
@@ -763,15 +769,21 @@
         led_safety_note: "<strong>HEAT SAFETY GUIDANCE:</strong> Always style on 100% dry hair, apply a heat protectant, and consult your licensed hairstylist or ask us during a free kiosk demo to choose the safest temperature setting for your hair type.",
         vid_eyebrow: "Battle Beauty Hair Academy",
         vid_title: "Step-by-Step Video Tutorials",
-        vid_sub: "Our video library is being updated with fresh styling demonstrations, blowout tutorials, and hair care routines. Check back soon as new videos go live!",
+        vid_sub: "Real demonstrations from Battle Beauty at Meadowood Mall — watch each tool in action, then come try it in person.",
         vid_slot_badge: "Video Slot • Coming Soon",
         vid_slot_sub: "Ready for upcoming tutorial upload",
-        vid1_title: "Blowout Brush Volume & Bristle Care",
-        vid1_desc: "How to detangle hair completely first and achieve a smooth, frizz-free blowout without stressing the bristles.",
-        vid2_title: "Red LED & IR+ Wide Styler Guide",
-        vid2_desc: "Selecting the right temperature for your hair texture and gliding smoothly for glass-like shine.",
-        vid3_title: "Botanical Hair Care Layering",
-        vid3_desc: "How to apply Trio Miracle Oil, Moroccan Serum, and Moroccan Mask for thermal protection and hydration.",
+        vid1_title: "Secado con el Cepillo Infrarrojo",
+        vid1_desc: "Mira cómo el cepillo secador infrarrojo alisa el cabello mientras la luz roja trabaja en el cuero cabelludo.",
+        vid2_title: "Cepillo de Vapor para el Cuero Cabelludo",
+        vid2_desc: "Luz roja, luz azul, vapor y vibración — el ritual completo para el cuero cabelludo en 30 segundos.",
+        vid3_title: "El Peine Alisador en Acción",
+        vid3_desc: "El peine alisador con calor deslizándose para un acabado suave, liso y brillante.",
+        vid4_title: "Hair Gloss Serum Capsules",
+        vid4_desc: "One capsule, instant gloss — see the shine before the blowout.",
+        vid5_title: "Trio Miracle Oil",
+        vid5_desc: "Shake, spray at arm's length, one pump each side — the heavy three-oil finish, done right.",
+        vid6_title: "Styling Comb for Beards",
+        vid6_desc: "Long beard, straightened and aligned — the comb is not just for hair.",
         con_eyebrow: "100% Free Kiosk Experience",
         con_title: "Book a Free 1-on-1 Tool & Hair Care Consultation",
         con_desc: "Visit our Meadowood Mall retail kiosk for a complimentary demonstration to find the ideal styling tool and hair care routine for your hair texture.",
@@ -857,7 +869,7 @@
         led_safety_note: "<strong>GUÍA DE SEGURIDAD TÉRMICA:</strong> Usa siempre las herramientas sobre cabello 100% seco, aplica protector térmico y consulta con tu estilista profesional o pregúntanos en una demostración gratuita en el kiosco para elegir la temperatura ideal para tu cabello.",
         vid_eyebrow: "Academia Capilar Battle Beauty",
         vid_title: "Tutoriales en Video Paso a Paso",
-        vid_sub: "Estamos preparando nuevos videos con demostraciones de peinado, uso del cepillo secador y rutinas de cuidado capilar. ¡Vuelve pronto para ver el nuevo contenido!",
+        vid_sub: "Demostraciones reales de Battle Beauty en Meadowood Mall — mira cada herramienta en acción y ven a probarla en persona.",
         vid_slot_badge: "Espacio de Video • Próximamente",
         vid_slot_sub: "Listo para subir nuevo tutorial",
         vid1_title: "Volumen con Cepillo Secador y Cuidado de Cerdas",
@@ -866,6 +878,12 @@
         vid2_desc: "Cómo elegir la temperatura correcta para tu tipo de cabello y deslizar suavemente para un brillo espejo.",
         vid3_title: "Rutina Botánica de Protección Capilar",
         vid3_desc: "Cómo aplicar Trio Miracle Oil, Moroccan Serum y Moroccan Mask para máxima hidratación y protección térmica.",
+        vid4_title: "Cápsulas de Suero para Brillo",
+        vid4_desc: "Una cápsula, brillo instantáneo — mira el brillo antes del secado.",
+        vid5_title: "Trio Miracle Oil",
+        vid5_desc: "Agita, rocía a un brazo de distancia, una aplicación por lado — el acabado de tres aceites, bien hecho.",
+        vid6_title: "Peine Alisador para Barbas",
+        vid6_desc: "Barba larga, alisada y alineada — el peine no es solo para el cabello.",
         con_eyebrow: "Experiencia 100% Gratuita en Kiosco",
         con_title: "Reserva una Consulta Gratuita 1 a 1",
         con_desc: "Visítanos en nuestro kiosco en Meadowood Mall para una demostración gratuita y descubre qué herramienta y rutina capilar se adaptan mejor a tu cabello.",
