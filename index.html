@@ -976,8 +976,26 @@
     function handleBooking(e) {
       e.preventDefault();
       const name = document.getElementById('clientName').value;
+      const email = document.getElementById('clientEmail').value;
+      const phone = document.getElementById('clientPhone').value;
       const tool = document.getElementById('toolInterest').value;
       const date = document.getElementById('visitDate').value;
+
+      // Send the request to Battle Beauty by email (FormSubmit).
+      // Fire-and-forget: the thank-you popup shows either way.
+      fetch('https://formsubmit.co/ajax/battlebeauty775@gmail.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          _subject: 'New consultation request — battle-beauty.com',
+          name: name,
+          email: email,
+          phone: phone,
+          tool_interest: tool,
+          visit_date: date,
+          language: currentLang
+        })
+      }).catch(function () { /* popup below tells them to text/WhatsApp */ });
 
       if (currentLang === 'es') {
         document.getElementById('modalTitle').innerText = "Solicitud de Consulta Recibida";
